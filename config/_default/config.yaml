@@ -93,6 +93,8 @@ params:
           desktop:  864
       links:
         desktop: 894
+        list:
+          desktop:  894
     sections:
       agenda:
         hero_single:
