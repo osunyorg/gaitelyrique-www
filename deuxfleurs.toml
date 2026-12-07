@@ -199,6 +199,10 @@ from = "/agenda/2026/cheers/cheers-3/index.html"
 to = "/agenda/2026/cheers-10/cheers-3/"
 
 [[redirects]]
+from = "/agenda/2026/cine-club-gaze-1-1/cine-club-gaze-2-1/index.html"
+to = "/agenda/2026/cine-club-gaze-2-1/"
+
+[[redirects]]
 from = "/la-fabrique-de-lepoque/actualites/2025-04-28-vers-un-lieu-culturel-regeneratif/index.html"
 to = "/la-fabrique-de-lepoque/actualites/2026-01-16-vers-un-lieu-culturel-regeneratif/"
 
@@ -613,6 +617,10 @@ to = "/agenda/2026/romsii/"
 [[redirects]]
 from = "/actualites/qu-est-ce-que-tu-fabriques/index.html"
 to = "/la-fabrique-de-lepoque/actualites/devenez-acteurice-de-l-epoque/"
+
+[[redirects]]
+from = "/agenda/2026/cine-club-gaze-1-1/cine-club-gaze-2/index.html"
+to = "/agenda/2026/cine-club-gaze-2/"
 
 [[redirects]]
 from = "/la-fabrique-de-lepoque/actualites/2025-12-23-lutter-contre-les-violences-sexistes-et-sexuelles-vss/index.html"
