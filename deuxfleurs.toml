@@ -263,6 +263,10 @@ from = "/personnes/david-suchestow/index.html"
 to = "/david-suchestow/"
 
 [[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/book-club-bd-urbaines/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/book-club-bd-urbaines/"
+
+[[redirects]]
 from = "/agenda/2026/la-vie-d-hawa-1/index.html"
 to = "/agenda/2026/hors-cadre-sandrine-chenivesse/"
 
@@ -301,6 +305,10 @@ to = "/agenda/solidarite/"
 [[redirects]]
 from = "/agenda/2025-1/06/index.html"
 to = "/agenda/2025/06/"
+
+[[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/manifeste-pour-une-critique-conviviale/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/manifeste-pour-une-critique-conviviale/"
 
 [[redirects]]
 from = "/evenement/ping-therapie/index.html"
@@ -465,6 +473,10 @@ to = "/agenda/expositions/2024-12-14-pulse/"
 [[redirects]]
 from = "/evenement/melissa-laveaux/index.html"
 to = "/agenda/2026/melissa-laveaux/"
+
+[[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/qui-a-tue-la-ville-conviviale-part-iii/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/qui-a-tue-la-ville-conviviale-part-iii/"
 
 [[redirects]]
 from = "/events/2026/04/25-susurre-festival/index.html"
@@ -683,6 +695,10 @@ from = "/equipe/equipe-editoriale/index.html"
 to = "/personnes/equipe-editoriale/"
 
 [[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/qui-a-tue-la-ville-conviviale-part-i/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/qui-a-tue-la-ville-conviviale-part-i/"
+
+[[redirects]]
 from = "/agenda/2025/biosphere-25-1/index.html"
 to = "/agenda/2025/evenementgaite-25-1/"
 
@@ -705,6 +721,10 @@ to = "/la-fabrique-de-lepoque/actualites/2026-01-17-participe-a-un-programme-din
 [[redirects]]
 from = "/equipe/index.html"
 to = "/personnes/"
+
+[[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/prendre-corps-les-recits-urbains-au-cinema-et-au-theatre/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/prendre-corps-les-recits-urbains-au-cinema-et-au-theatre/"
 
 [[redirects]]
 from = "/agenda/2026/lg/ensemble-pour-que-lecoute-ne-sarrete-jamais/index.html"
@@ -749,6 +769,10 @@ to = "/agenda/2024/11/"
 [[redirects]]
 from = "/la-fabrique-de-lepoque/actualites/2026-01-20-un-site-web-eco-et-socio-concu/index.html"
 to = "/la-fabrique-de-lepoque/actualites/2025-12-06-un-site-web-eco-et-socio-concu/"
+
+[[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/qui-a-tue-la-ville-conviviale-part-ii/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/qui-a-tue-la-ville-conviviale-part-ii/"
 
 [[redirects]]
 from = "/la-fabrique-de-lepoque/actualites/2026-01-29-faire-tourner-lexposition-pulse-de-1024-architecture/index.html"
@@ -843,12 +867,20 @@ from = "/agenda/2024-1/12/index.html"
 to = "/agenda/2024/12/"
 
 [[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/la-sf-comme-refuge-de-la-ville-conviviale/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/la-sf-comme-refuge-de-la-ville-conviviale/"
+
+[[redirects]]
 from = "/agenda/2024-1/10/index.html"
 to = "/agenda/2024/10/"
 
 [[redirects]]
 from = "/infos-pratiques/le-lieu/studio-13-16/index.html"
 to = "/infos-pratiques/le-lieu/galerie-studio-13-16/"
+
+[[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/bookclub-geant/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/bookclub-geant/"
 
 [[redirects]]
 from = "/agenda/2024-1/02/index.html"
