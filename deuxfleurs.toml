@@ -883,10 +883,6 @@ from = "/infos-pratiques/le-lieu/studio-13-16/index.html"
 to = "/infos-pratiques/le-lieu/galerie-studio-13-16/"
 
 [[redirects]]
-from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/bookclub-geant/index.html"
-to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/bookclub-geant/"
-
-[[redirects]]
 from = "/agenda/2024-1/02/index.html"
 to = "/agenda/2024/02/"
 
