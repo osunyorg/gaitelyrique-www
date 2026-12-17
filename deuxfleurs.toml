@@ -875,6 +875,10 @@ from = "/agenda/2024-1/10/index.html"
 to = "/agenda/2024/10/"
 
 [[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/24-place-beaumarchais/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/24-place-beaumarchais/"
+
+[[redirects]]
 from = "/infos-pratiques/le-lieu/studio-13-16/index.html"
 to = "/infos-pratiques/le-lieu/galerie-studio-13-16/"
 
