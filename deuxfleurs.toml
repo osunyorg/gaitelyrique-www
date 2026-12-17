@@ -247,6 +247,10 @@ from = "/agenda/expositions/2026-04-17-tetes-daffiches/index.html"
 to = "/agenda/expositions/2026-09-02-tetes-daffiches/"
 
 [[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/remise-du-prix-des-litteratures-urbaines/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/remise-du-prix-des-litteratures-urbaines/"
+
+[[redirects]]
 from = "/agenda/2025/views-cine-club/2025-06-04-views-cine-club/index.html"
 to = "/agenda/2025/views-cine-club/views-cine-club-1/"
 
@@ -349,6 +353,10 @@ to = "/agenda/2025/07/"
 [[redirects]]
 from = "/la-fabrique-de-lepoque/actualites/2025-04-15-louez-nos-espaces-de-travail-devenez-residente/index.html"
 to = "/la-fabrique-de-lepoque/actualites/2026-01-16-louez-nos-espaces-de-travail-devenez-residente/"
+
+[[redirects]]
+from = "/agenda/2026/festival-et-prix-des-litteratures-urbaines-2027/book-club/index.html"
+to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/book-club/"
 
 [[redirects]]
 from = "/agenda/2025/distributions-etudiantes/index.html"
