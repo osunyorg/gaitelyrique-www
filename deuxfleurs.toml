@@ -343,10 +343,6 @@ from = "/evenement/municipales-les-voix-quon-nentend-pas/index.html"
 to = "/agenda/2026/voter-est-ce-encore-utile/"
 
 [[redirects]]
-from = "/events/2026/03/04-les-vies-quon-mene/index.html"
-to = "/agenda/2026/les-vies-quon-mene/"
-
-[[redirects]]
 from = "/agenda/2025-1/07/index.html"
 to = "/agenda/2025/07/"
 
@@ -849,10 +845,6 @@ to = "/agenda/2025/02/"
 [[redirects]]
 from = "/evenement/fata-morgana/index.html"
 to = "/agenda/2026/fata-morgana/"
-
-[[redirects]]
-from = "/events/2026/03/28-le-voyage-en-ukraine/index.html"
-to = "/agenda/2026/les-vies-quon-mene/gentrifier-votre-quartier-leur-projet/"
 
 [[redirects]]
 from = "/agenda/2026/cheers/cheers-1-1/index.html"
