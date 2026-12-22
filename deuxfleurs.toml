@@ -127,6 +127,10 @@ from = "/agenda/2024-1/09/index.html"
 to = "/agenda/2024/09/"
 
 [[redirects]]
+from = "/agenda/2026/les-vies-quon-mene/inegalites-scolaires-quand-letat-baisse-les-bras-les-classes-populaires-montrent-le-chemin/index.html"
+to = "/agenda/2026/inegalites-scolaires-quand-letat-baisse-les-bras-les-classes-populaires-montrent-le-chemin/"
+
+[[redirects]]
 from = "/agenda/2026/afro-poetry-portrait-dune-france-aux-reves-illimites/index.html"
 to = "/agenda/2026/boeuf-sans-viande-invite-christelle-bakima-poundza/"
 
@@ -295,6 +299,10 @@ from = "/index.php/evenement/ouai-stephane/index.html"
 to = "/agenda/2026/ouai-stephane/"
 
 [[redirects]]
+from = "/agenda/2026/les-vies-quon-mene/les-classes-populaires-ont-elles-encore-droit-aux-vacances/index.html"
+to = "/agenda/2026/les-classes-populaires-ont-elles-encore-droit-aux-vacances/"
+
+[[redirects]]
 from = "/agenda/2027/effraction-2027/index.html"
 to = "/agenda/2027/effractions-2027/"
 
@@ -345,6 +353,10 @@ to = "/agenda/2026/voter-est-ce-encore-utile/"
 [[redirects]]
 from = "/agenda/2025-1/07/index.html"
 to = "/agenda/2025/07/"
+
+[[redirects]]
+from = "/agenda/2026/les-vies-quon-mene/ia-algo-et-lutte-des-classes-qui-travaille-pour-qui/index.html"
+to = "/agenda/2026/ia-algo-et-lutte-des-classes-qui-travaille-pour-qui/"
 
 [[redirects]]
 from = "/la-fabrique-de-lepoque/actualites/2025-04-15-louez-nos-espaces-de-travail-devenez-residente/index.html"
@@ -493,6 +505,10 @@ to = "/agenda/2026/infinity-song/"
 [[redirects]]
 from = "/actualites/2025-04-15-triple-comptabilite/index.html"
 to = "/la-fabrique-de-lepoque/actualites/2025-04-15-triple-comptabilite/"
+
+[[redirects]]
+from = "/agenda/2026/les-vies-quon-mene/les-vies-quon-mene-3/index.html"
+to = "/agenda/2026/les-vies-quon-mene-3/"
 
 [[redirects]]
 from = "/actualites/partageons-nos-outils/index.html"
@@ -735,6 +751,10 @@ from = "/agenda/2026/lg/ensemble-pour-que-lecoute-ne-sarrete-jamais/index.html"
 to = "/agenda/2026/pour-la-justice-et-lemancipation-de-tous/ensemble-pour-que-lecoute-ne-sarrete-jamais/"
 
 [[redirects]]
+from = "/agenda/2026/les-vies-quon-mene/sport-la-distinction-nest-pas-quune-affaire-de-biscotos/index.html"
+to = "/agenda/2026/sport-la-distinction-nest-pas-quune-affaire-de-biscotos/"
+
+[[redirects]]
 from = "/agenda/expositions/solidarite/index.html"
 to = "/agenda/solidarite/"
 
@@ -831,6 +851,10 @@ from = "/agenda/2026/docteure-love/docteure-love-le-talk-du-coeur-sur-la-table-1
 to = "/agenda/2026/docteure-love-le-talk-du-coeur-sur-la-table-1/"
 
 [[redirects]]
+from = "/agenda/2026/les-vies-quon-mene/ecologie-les-classes-populaires-donnent-le-ton/index.html"
+to = "/agenda/2026/ecologie-les-classes-populaires-donnent-le-ton/"
+
+[[redirects]]
 from = "/agenda/2025-1/01/index.html"
 to = "/agenda/2025/01/"
 
@@ -925,6 +949,10 @@ to = "/agenda/2027/festival-et-prix-des-litteratures-urbaines-2027/remise-du-pri
 [[redirects]]
 from = "/agenda/2026/docteur-love/docteure-love-le-talk-du-coeur-sur-la-table-1/index.html"
 to = "/agenda/2026/docteure-love-le-talk-du-coeur-sur-la-table-1/"
+
+[[redirects]]
+from = "/agenda/2026/les-vies-quon-mene/mode-quand-les-classes-populaires-imposent-leurs-styles/index.html"
+to = "/agenda/2026/mode-quand-les-classes-populaires-imposent-leurs-styles/"
 
 [[redirects]]
 from = "/espaces/index.html"
